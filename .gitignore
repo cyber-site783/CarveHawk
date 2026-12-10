@@ -1,0 +1,6 @@
+# CarveHawk build outputs and local artefacts
+__pycache__/
+*.pyc
+carvehawk_output/
+demo/
+*.img
