@@ -53,8 +53,8 @@ The name **CarveHawk** was checked before release and is unique:
 ## Quick start
 
 ```sh
-git clone https://github.com/cyber-site783/CarveHawk-.git
-cd CarveHawk-
+git clone https://github.com/cyber-site783/CarveHawk.git
+cd CarveHawk
 ./demo.sh
 ```
 
